@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>وثق لحظاتك الجميلة معنا</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+header {
+    background: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 24px;
+}
+header img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+}
+nav {
+    background: #444;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    margin: 5px;
+    display: inline-block;
+    background: #555;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+nav a:hover {
+    background: #777;
+}
+section {
+    padding: 20px;
+    text-align: center;
+    display: none; /* إخفاء الأقسام بشكل افتراضي */
+}
+section.active {
+    display: block; /* إظهار القسم عند تحديده */
+}
+.image-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+.image-container img {
+    width: 30%;
+    max-width: 200px;
+    border-radius: 5px;
+    transition: transform 0.3s ease;
+}
+.image-container img:hover {
+    transform: scale(1.05);
+}
+.rating-box, .booking-box, .contact-box {
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 50%;
+}
+.hidden {
+    display: none;
+}
+form input, form textarea, form button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+form button {
+    background: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+form button:hover {
+    background: #555;
+}
+.social-links {
+    margin-top: 30px;
+}
+.social-links a {
+    text-decoration: none;
+    margin: 20px;
+    display: inline-block;
+    width: 50px;  /* عرض الأيقونات */
+    height: 50px; /* ارتفاع الأيقونات */
+}
+.social-links img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%; /* جعل الأيقونات دائرية */
+    transition: transform 0.3s ease;
+}
+.social-links img:hover {
+    transform: scale(1.1);
+}
+#average-rating {
+    font-size: 20px;
+    margin-top: 20px;
+}
+/* تكبير النص في قسم "نبذة عنا" */
+#about p {
+    font-size: 18px; /* يمكنك تعديل هذا الحجم حسب ما تفضله */
+    line-height: 1.6; /* تباعد الأسطر */
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>مرحبـــــــــــــــــا بـــــــــــــــــــــــــــكم في مــــوقــــعـــنا</h1>
+    <img src="images/IMG_2225.JPG" alt="صورة الواجهة" />
+</header>
+
+<nav>
+    <a href="#" onclick="showSection('offers')">العروض</a>
+    <a href="#" onclick="showSection('videos')">فيديوهات</a>
+    <a href="#" onclick="showSection('images')">صور</a>
+    <a href="#" onclick="showSection('about')">نبذة عنا</a>
+    <a href="#" onclick="showSection('ratings')">تقييم الزبائن</a>
+    <a href="#" onclick="showSection('booking')">الحجوزات</a>
+    <a href="#" onclick="showSection('contact')">لمزيد من التفاصيل تواصلوا معنا</a>
+</nav>
+
+<section id="images" class="hidden">
+    <h2>نماذج من الصور</h2>
+    <div class="image-container">
+        <img src="images/IMG_0193.JPG" alt="عرض 1" />
+        <img src="images/IMG_0428.JPG" alt="عرض 2" />
+        <img src="images/IMG_1887.JPG" alt="عرض 3" />
+        <img src="images/IMG_1893.JPG" alt="عرض 4" />
+        <img src="images/IMG_2220.JPG" alt="عرض 5" />
+        <img src="images/IMG_2232.JPG" alt="عرض 6" />
+        <img src="images/IMG_3264.JPG" alt="عرض 7" />
+        <img src="images/IMG_3266.JPG" alt="عرض 8" />
+        <img src="images/IMG_3376.JPG" alt="عرض 9" />
+        <img src="images/IMG_3560.JPG" alt="عرض 10" />
+        <img src="images/IMG_3826.JPG" alt="عرض 11" />
+        <img src="images/IMG_3801.JPG" alt="عرض 12" />
+        <img src="images/IMG_9581.JPG" alt="عرض 13" />
+        <img src="images/IMG_9573.JPG" alt="عرض 14" />
+        <img src="images/IMG_9276.JPG" alt="عرض 15" />
+    </div>
+</section>
+
+<section id="videos" class="hidden">
+<h2>نماذج من الفيديوهات</h2>
+<div class="image-container">
+<video width="320" height="240" controls>
+<source src="videos/0811 (1).mp4" type="video/mp4">
+متصفحك لا يدعم تشغيل الفيديو.
+</video>
+<video width="320" height="240" controls>
+<source src="videos/0811 (1)(1).mp4" type="video/mp4">
+متصفحك لا يدعم تشغيل الفيديو.
+</video>
+<video width="320" height="240" controls>
+<source src="videos/0811 (1)(2).mp4" type="video/mp4">
+متصفحك لا يدعم تشغيل الفيديو.
+</video>
+<video width="320" height="240" controls>
+<source src="videos/0811 (1)(3).mp4" type="video/mp4">
+متصفحك لا يدعم تشغيل الفيديو.
+</video>
+<video width="320" height="240" controls>
+<source src="videos/0811 (1)(4).mp4" type="video/mp4">
+متصفحك لا يدعم تشغيل الفيديو.
+</video>
+<video width="320" height="240" controls>
+<source src="videos/0811 (1)(5).mp4" type="video/mp4">
+متصفحك لا يدعم تشغيل الفيديو.
+</video>
+<video width="320" height="240" controls>
+<source src="videos/0811 (1)(6).mp4" type="video/mp4">
+متصفحك لا يدعم تشغيل الفيديو
+</video>
+<video width="320" height="240" controls>
+<source src="videos/0811 (1)(7).mp4" type="video/mp4">
+متصفحك لا يدعم تشغيل الفيديو
+</video>
+</div>
+</section>
+
+<section id="offers" class="hidden">
+    <h2>الخصومات و العروض</h2>
+    <div class="image-container">
+        <img src="offers/دعوة زفاف بلون الابيض و البنى بسيط (1).png" alt="صورة 1" />
+        <img src="offers/دعوة زفاف بلون الابيض و البنى بسيط (2).png" alt="صورة 2" />
+        <img src="offers/دعوة زفاف بلون الابيض و البنى بسيط (3).png" alt="صورة 3" />
+        <img src="offers/دعوة زفاف بلون الابيض و البنى بسيط (4).png" alt="صورة 4" />
+        <img src="offers/دعوة زفاف بلون الابيض و البنى بسيط.png" alt="صورة 5" />
+        <img src="offers/omr__97 1.jpeg" alt="صورة 6" />
+    </div>
+</section>
+
+<section id="ratings" class="hidden">
+    <h2>اراء عملائنا</h2>
+    <div class="rating-box">
+        <label for="customer-rating">اختر تقييمك:</label>
+        <select id="customer-rating">
+            <option value="10">ممتاز (10)</option>
+            <option value="8">جيد جدًا (8)</option>
+            <option value="6">جيد (6)</option>
+            <option value="4">متوسط (4)</option>
+            <option value="2">سيئ (2)</option>
+            <option value="0">سيئ جدًا (0)</option>
+        </select>
+        <button onclick="submitRating()">إرسال التقييم</button>
+        <p id="rating-message" style="margin-top: 10px;"></p>
+        <h3>التقييمات السابقة:</h3>
+        <ul id="ratings-list"></ul>
+        <div id="average-rating">متوسط التقييم: 0 / 10</div>
+    </div>
+</section>
+
+<!-- قسم الحجوزات مع نموذج إرسال -->
+<section id="booking" class="hidden">
+  <h2>الحجوزات المتوفرة</h2>
+  <div class="booking-box">
+    <form action="https://formsubmit.co/omaroma742@gmail.com" method="POST">
+      <label for="name">الاسم الكامل:</label>
+      <input type="text" id="name" name="name" required placeholder="اكتب اسمك هنا" />
+
+      <label for="email">البريد الإلكتروني:</label>
+      <input type="email" id="email" name="email" required placeholder="example@email.com" />
+
+      <label for="phone">رقم الهاتف:</label>
+      <input type="tel" id="phone" name="phone" required placeholder="مثال: 0096895713053" />
+
+      <label for="booking-date">اختر تاريخ الحجز:</label>
+      <input type="date" id="booking-date" name="booking_date" required min="<?php echo date('Y-m-d'); ?>" />
+
+      <label for="details">ملاحظات إضافية:</label>
+      <textarea id="details" name="details" rows="4" placeholder="يمكنك إضافة أي ملاحظات"></textarea>
+
+      <!-- يمكنك إضافة حقل مخفي لتعطيل رسالة التأكيد الافتراضية -->
+      <input type="hidden" name="_captcha" value="false" />
+
+      <!-- إعادة توجيه بعد الإرسال -->
+      <input type="hidden" name="_next" value="https://yourdomain.com/thankyou.html" />
+
+      <button type="submit">إرسال الحجز</button>
+    </form>
+  </div>
+</section>
+
+<section id="about" class="hidden">
+    <h2>نبذة عنا</h2>
+    <p>حن نقدم لكم تجربة تصوير استثنائية تلبي جميع مناسباتكم الخاصة والمهنية بجودة عالية وإبداع لا حدود له. فريقنا من المصورين المحترفين يمتلكون خبرة واسعة وأدوات متطورة لالتقاط أجمل اللحظات وتحويلها إلى ذكريات خالدة.
+
+📸 خدمات التصوير التي نقدمها:
+1. تصوير المناسبات والأفراح
+نحفظ لكم أجمل تفاصيل أفراحكم باحترافية عالية، من لحظات الفرح الأولى إلى آخر اللحظات المسكرة. نضمن لكم صورًا طبيعية وفنية تعبر عن روح المناسبة بكل ألقها.
+
+2. تصوير الخريجين
+ن لحظة التخرج بصور أنيقة ومميزة، سواءً كانت جلسات فردية أو جماعية. نقدم خلفيات إبداعية وإضاءة احترافية لتظهروا بأبهى حلة في هذه الذكرى العظيمة.
+
+3. تصوير الفعاليات والمؤتمرات
+نغطي جميع فعالياتكم باحترافية ودقة، من المؤتمرات والندوات إلى الحفلات والمناسبات الرسمية، مع التركيز على التفاصيل المهمة واللحظات الحاسمة.
+
+4. تصوير المنتجات بشكل احترافي
+نقدم لكم صورًا جذابة وعالية الجودة لمنتجاتكم، مما يعزز وجودها في السوق ويزيد من مبيعاتكم. نستخدم أحدث تقنيات الإضاءة والزوايا لإبراز جمال كل منتج.
+
+5. تصوير الأطفال بأناقة وبراءة
+نلتقط أجمل تعابير طفولتهم في جلسات ممتعة وملونة، سواءً في الاستوديو أو في الأماكن الخارجية. نحرص على توثيق براءتهم وفرحهم بطريقة فنية تلامس القلب.
+
+6. تصوير فيديوهات قصيرة احترافية
+ننتج لكم فيديوهات قصيرة مميزة للمناسبات، الإعلانات، أو الترويج لمنتجاتكم بأسلوب إبداعي وسلس، مع مونتاج احترافي يضمن تأثيرًا قويًا على المشاهد.
+
+لماذا نحن؟
+✔ فريق محترف وخلاق.
+✔ أحدث المعدات والتقنيات.
+✔ جودة عالية وتحرير احترافي.
+✔ مرونة في التعامل وتنفيذ الأفكار..
+لحظاتكم تستحق الأفضل... ونحن هنا لتحقيق ذلك! 🌟...
+    </p>
+</section>
+
+<!-- قسم تواصل معنا -->
+<section id="contact" class="hidden">
+    <h2>لمزيد من التفاصيل تواصلوا معنا عبر حسابات الرسمية</h2>
+    <div class="social-links">
+        <a href="https://www.instagram.com/omr__97?igsh=MTVjM2lneHJmY2x5eA==" target="_blank">
+            <img src="icons/9971F564-D7C8-4565-A111-4764C5538772.jpeg" alt="إنستغرام" />
+        </a>
+        <a href="https://api.whatsapp.com/send?l=ar&phone=96895713053" target="_blank">
+            <img src="icons/CF1CF6C5-B814-4A99-8D41-099DD99D8030.jpeg" alt="واتساب" />
+        </a>
+        <a href="mailto:omaroma742@gmail.com">
+            <img src="icons/pngegg (18).png" alt="إيميل" />
+        </a>
+        <a href="https://snapchat.com/t/0c9WBPgn" target="_blank">
+            <img src="icons/AA2B3341-0471-4E47-99EB-826489F6170A.jpeg" alt="سناب شات" />
+        </a>
+    </div>
+</section>
+
+<script>
+// الجزء الخاص بإظهار الأقسام
+function showSection(sectionId) {
+    let sections = document.querySelectorAll("section");
+    sections.forEach(section => section.classList.remove("active"));
+    document.getElementById(sectionId).classList.add("active");
+}
+
+// تخزين التقييمات
+let ratings = [];
+
+function submitRating() {
+    let rating = document.getElementById("customer-rating").value;
+    ratings.push(rating);
+    updateRatingsList();
+    calculateAverageRating();
+    document.getElementById("rating-message").textContent = "تم إرسال التقييم بنجاح!";
+}
+
+function updateRatingsList() {
+    let list = document.getElementById("ratings-list");
+    list.innerHTML = "";
+    ratings.forEach(rating => {
+        let li = document.createElement("li");
+        li.textContent = "تقييم: " + rating + "/10";
+        list.appendChild(li);
+    });
+}
+
+function calculateAverageRating() {
+    let total = ratings.reduce((acc, rating) => acc + Number(rating), 0);
+    let average = total / ratings.length;
+    document.getElementById("average-rating").textContent = "متوسط التقييم: " + average.toFixed(1) + "/10";
+}
+</script>
+
+</body>
+</html>
